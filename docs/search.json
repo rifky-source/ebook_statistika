@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "",
     "text": "Kata Pengantar\nDengan mengucap syukur kepada Tuhan Yang Maha Esa, saya sangat senang dapat mempersembahkan eBook “Quarto Template” kepada para pembaca dan pengguna. eBook ini disusun sebagai panduan praktis untuk membantu mahasiswa, dosen, peneliti, serta praktisi dalam memanfaatkan Quarto sebagai salah satu perangkat untuk menyusun, mengelola, dan menerbitkan dokumen secara profesional.\nQuarto merupakan perangkat open-source scientific and technical publishing yang memungkinkan pengguna mengintegrasikan teks, kode pemrograman, hasil analisis, visualisasi data, serta berbagai elemen pendukung lainnya ke dalam satu dokumen. Dengan Quarto, proses penulisan dan publikasi dapat dilakukan secara lebih terstruktur, reproducible, dan efisien dalam berbagai format keluaran, seperti HTML, PDF, Microsoft Word, serta format publikasi lainnya.\nContoh sitasi: tuliskan [@xie2015] untuk merujuk entri xie2015 di references/book.bib. Pada hasil render, sitasinya tampil seperti ini [1].\nMelalui eBook ini, pembaca akan diperkenalkan pada penggunaan template Quarto, mulai dari pengenalan struktur proyek, pengaturan konfigurasi, penulisan dokumen menggunakan Markdown, integrasi kode pemrograman, pengelolaan referensi, hingga proses rendering menjadi dokumen yang siap digunakan dan dipublikasikan.\nMateri disusun secara bertahap agar mudah dipahami dan dipraktikkan, termasuk oleh pengguna yang baru pertama kali mengenal Quarto. Template dan contoh yang disajikan diharapkan dapat menjadi referensi dalam mengembangkan berbagai kebutuhan dokumentasi akademik, laporan penelitian, modul pembelajaran, buku elektronik, maupun publikasi berbasis data.\nSaya berharap eBook ini dapat memberikan manfaat nyata dalam mendukung peningkatan literasi digital, produktivitas akademik, dan penerapan praktik penulisan ilmiah yang modern. Lebih dari sekadar panduan teknis, eBook ini diharapkan dapat mendorong pembaca untuk mengeksplorasi berbagai kemampuan Quarto dan mengembangkan template sesuai dengan kebutuhan masing-masing.\nSaya menyadari bahwa eBook ini masih memiliki ruang untuk penyempurnaan. Oleh karena itu, kritik, saran, dan masukan dari para pembaca sangat diharapkan sebagai bahan evaluasi untuk pengembangan edisi berikutnya.\nAkhir kata, semoga eBook ini dapat menjadi referensi yang bermanfaat dan memberikan kontribusi positif bagi dunia pendidikan, penelitian, dan pengembangan ilmu pengetahuan.\nRifky Putra Praditia\nPenulis",
     "crumbs": [
@@ -12,7 +12,7 @@
   {
     "objectID": "index.html#penulis",
     "href": "index.html#penulis",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "Penulis",
     "text": "Penulis\n\n\n\nFoto Rifky Putra Praditia\n\n\nRifky Putra Praditia merupakan mahasiswa baru Program Studi Sains Data di Institut Teknologi Sains Bandung (ITSB) tahun 2026. Penulis memiliki ketertarikan dalam bidang teknologi informasi, pengolahan data, dan perkembangan teknologi berbasis kecerdasan buatan.\nSebagai mahasiswa Sains Data, Penulis memiliki semangat untuk mempelajari berbagai bidang, khususnya Data Analytics, Machine Learning, Statistika, dan Big Data. Ia juga tertarik untuk mengembangkan kemampuan dalam bahasa pemrograman seperti Python dan R, serta mempelajari berbagai tools yang digunakan dalam proses pengolahan, analisis, dan visualisasi data.\nMelalui proses pembelajaran di perguruan tinggi, ia berharap dapat memperluas wawasan, meningkatkan keterampilan teknis, serta memperoleh pengalaman dalam mengerjakan berbagai proyek berbasis data. Baginya, Sains Data merupakan bidang yang memiliki peluang besar dalam membantu menyelesaikan berbagai permasalahan melalui pemanfaatan data dan teknologi. Github,",
     "crumbs": [
@@ -22,7 +22,7 @@
   {
     "objectID": "index.html#ucapan-terima-kasih",
     "href": "index.html#ucapan-terima-kasih",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "Ucapan Terima Kasih",
     "text": "Ucapan Terima Kasih\nProses penulisan Tempate eBook ini tidak terlepas dari dukungan berbagai pihak. Saya ingin mengucapkan terima kasih kepada:\n\nKeluarga yang selalu memberikan dukungan moral dan semangat tanpa henti.\nRekan-rekan dan Kolaborator yang telah memberikan masukan, saran, dan kritik yang konstruktif.\nInstitusi dan Organisasi, Khususnya ITSB yang telah menyediakan sumber daya dan fasilitas yang diperlukan selama proses penelitian dan penulisan.\n\nSaya berharap Template eBook ini dapat menjadi referensi yang bermanfaat dan memberikan inspirasi serta pengetahuan baru bagi pembaca. Semoga Ebook ini dapat memenuhi ekspektasi dan kebutuhan para pembaca dan semoga ilmu yang disampaikan dapat bermanfaat bagi semua.",
     "crumbs": [
@@ -32,7 +32,7 @@
   {
     "objectID": "index.html#masukan-saran",
     "href": "index.html#masukan-saran",
-    "title": "Quarto Template",
+    "title": "Buku Statistika",
     "section": "Masukan & Saran",
     "text": "Masukan & Saran\nSemua masukan dan tanggapan Anda sangat berarti bagi kami untuk memperbaiki Ebook Quarto Template ini kedepannya. Bagi para pembaca/pengguna yang ingin menyampaikan masukan dan tanggapan, dipersilahkan melalui kontak dibawah ini!\nEmail: rifkypraditia01@gmail.com\n\n\n\n\n[1] Y. Xie, Dynamic Documents with R and knitr, 2nd ed. Boca Raton, Florida: Chapman; Hall/CRC, 2015.",
     "crumbs": [
@@ -522,11 +522,281 @@
   {
     "objectID": "chapters/bab-3.html",
     "href": "chapters/bab-3.html",
-    "title": "3  Bab3",
+    "title": "3  Uji Z & Uji T",
     "section": "",
-    "text": "3.1 Praktikum",
+    "text": "3.1 Pendahuluan\nProgram Studi: Data Science Konteks Sesi: Pertemuan 11 – Uji z dan Uji t\nPertemuan 10 membangun kerangka uji hipotesis dengan satu kendaraan: uji z satu sampel dengan \\(\\sigma\\) diketahui. Di dunia nyata, pertanyaan yang muncul lebih beragam:\nSelain itu, \\(\\sigma\\) populasi hampir tidak pernah diketahui. Pertemuan ini membahas keluarga uji z dan uji t yang menjawab ketiga jenis pertanyaan tersebut, termasuk cara memilih uji yang tepat, memeriksa asumsinya, dan menafsirkan output R.",
     "crumbs": [
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Bab3</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#pendahuluan",
+    "href": "chapters/bab-3.html#pendahuluan",
+    "title": "3  Uji Z & Uji T",
+    "section": "",
+    "text": "“Apakah rata-rata waktu penyelesaian tiket support memenuhi target 24 jam?” – satu kelompok dibandingkan dengan sebuah angka.\n“Apakah desain halaman checkout baru lebih cepat daripada desain lama?” – dua kelompok independen.\n“Apakah skor karyawan meningkat setelah pelatihan?” – dua pengukuran pada orang yang sama.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#tujuan-pembelajaran",
+    "href": "chapters/bab-3.html#tujuan-pembelajaran",
+    "title": "3  Uji Z & Uji T",
+    "section": "3.2 Tujuan Pembelajaran",
+    "text": "3.2 Tujuan Pembelajaran\nSetelah menyelesaikan praktikum ini, mahasiswa mampu:\n\nMemilih uji yang tepat (z atau t; satu sampel, dua sampel independen, atau berpasangan) berdasarkan desain data.\nMelakukan uji z satu sampel dan uji z dua sampel.\nMelakukan uji t satu sampel, uji t dua sampel independen (pooled dan Welch), dan uji t berpasangan, baik secara manual maupun dengan t.test().\nMemeriksa asumsi masing-masing uji.\nMenafsirkan statistik t/z, derajat bebas, p-value, selang kepercayaan, dan besar efek (Cohen’s d), lalu melaporkannya dengan benar.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#peta-alur-belajar",
+    "href": "chapters/bab-3.html#peta-alur-belajar",
+    "title": "3  Uji Z & Uji T",
+    "section": "3.3 Peta Alur Belajar",
+    "text": "3.3 Peta Alur Belajar\n\n\n\n\n\n\n\n\nTahap\nBagian\nFokus\n\n\n\n\n1\nMemilih Uji\nPohon keputusan z vs t; satu, dua, berpasangan\n\n\n2\nUji z\nSatu sampel; dua sampel\n\n\n3\nDistribusi t dan Asumsinya\nDerajat bebas; normalitas; ketahanan\n\n\n4\nUji t Satu Sampel\nMembandingkan satu mean dengan target\n\n\n5\nUji t Independen\nPooled vs Welch; besar efek\n\n\n6\nUji t Berpasangan\nData before-after; mengapa pasangan penting\n\n\n7\nMenafsirkan dan Melaporkan\nMembaca output t.test()\n\n\n8–9\nStudi Kasus & Latihan Mandiri\nEvaluasi program pelatihan; dataset sleep dan ToothGrowth\n\n\n10–12\nReferensi Praktis\nKesalahan umum, cheat sheet R, glosarium\n\n\n\nPraktikum ini hanya menggunakan base R (tidak memerlukan instalasi paket tambahan).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#pertanyaan-kunci",
+    "href": "chapters/bab-3.html#pertanyaan-kunci",
+    "title": "3  Uji Z & Uji T",
+    "section": "4.1 Pertanyaan Kunci",
+    "text": "4.1 Pertanyaan Kunci\n\n\n\n\n\n\n\nPertanyaan\nPilihan\n\n\n\n\n1. Berapa kelompok/pengukuran yang dibandingkan?\nSatu kelompok vs angka acuan; dua kelompok\n\n\n2. Jika dua, apakah datanya berpasangan?\nUnit yang sama diukur dua kali (atau dipasangkan) vs unit berbeda\n\n\n3. Apakah \\(\\sigma\\) populasi diketahui?\nYa (atau \\(n\\) sangat besar) → z; tidak → t",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#tabel-ringkas",
+    "href": "chapters/bab-3.html#tabel-ringkas",
+    "title": "3  Uji Z & Uji T",
+    "section": "4.2 Tabel Ringkas",
+    "text": "4.2 Tabel Ringkas\n\n\n\n\n\n\n\n\n\nDesain\n\\(\\sigma\\) diketahui\n\\(\\sigma\\) tidak diketahui\nFungsi R\n\n\n\n\nSatu sampel vs \\(\\mu_0\\)\nUji z satu sampel\nUji t satu sampel (\\(df = n-1\\))\nt.test(x, mu = mu0)\n\n\nDua sampel independen\nUji z dua sampel\nUji t independen (Welch atau pooled)\nt.test(x, y)\n\n\nDua pengukuran berpasangan\n(jarang)\nUji t berpasangan (\\(df = n-1\\) pasangan)\nt.test(x, y, paired = TRUE)\n\n\n\n\n\n\n\n\n\nTip\n\n\n\nDalam praktik, uji t adalah pilihan bawaan. Uji z dipakai bila \\(\\sigma\\) benar-benar diketahui dari proses yang stabil (misalnya spesifikasi mesin) atau bila sampel sangat besar sehingga \\(s \\approx \\sigma\\) dan distribusi t praktis sama dengan normal.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#uji-z-satu-sampel-ringkasan",
+    "href": "chapters/bab-3.html#uji-z-satu-sampel-ringkasan",
+    "title": "3  Uji Z & Uji T",
+    "section": "5.1 Uji z Satu Sampel (Ringkasan)",
+    "text": "5.1 Uji z Satu Sampel (Ringkasan)\n\\[z = \\frac{\\bar{x} - \\mu_0}{\\sigma / \\sqrt{n}}\\]\n\nuji_z1 &lt;- function(x, mu0, sigma, arah = c(\"dua\", \"kanan\", \"kiri\")) {\n  arah &lt;- match.arg(arah)\n  z &lt;- (mean(x) - mu0) / (sigma / sqrt(length(x)))\n  p &lt;- switch(arah, dua = 2 * pnorm(-abs(z)), kanan = 1 - pnorm(z), kiri = pnorm(z))\n  c(x_bar = mean(x), z = z, p_value = p)\n}\n\nset.seed(111)\nberat &lt;- round(rnorm(36, 247.8, 6), 1)   # kemasan kopi; sigma mesin = 6 g\nround(uji_z1(berat, mu0 = 250, sigma = 6), 4)\n\n   x_bar        z  p_value \n245.9639  -4.0361   0.0001",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#uji-z-dua-sampel",
+    "href": "chapters/bab-3.html#uji-z-dua-sampel",
+    "title": "3  Uji Z & Uji T",
+    "section": "5.2 Uji z Dua Sampel",
+    "text": "5.2 Uji z Dua Sampel\nMembandingkan mean dua populasi independen bila \\(\\sigma_1\\) dan \\(\\sigma_2\\) diketahui (atau kedua sampel besar, sehingga \\(s_1, s_2\\) dapat dipakai sebagai pengganti):\n\\[z = \\frac{(\\bar{x}_1 - \\bar{x}_2) - (\\mu_1 - \\mu_2)_0}{\\sqrt{\\dfrac{\\sigma_1^2}{n_1} + \\dfrac{\\sigma_2^2}{n_2}}}\\]\nBiasanya \\((\\mu_1 - \\mu_2)_0 = 0\\) (“tidak ada perbedaan”).\nContoh: Sebuah e-commerce membandingkan rata-rata nilai belanja per transaksi di Bandung dan Surabaya. Karena sampel sangat besar, simpangan baku sampel dipakai sebagai \\(\\sigma\\).\n\nuji_z2 &lt;- function(x1, x2, sigma1 = sd(x1), sigma2 = sd(x2), selisih0 = 0, conf = 0.95) {\n  se &lt;- sqrt(sigma1^2 / length(x1) + sigma2^2 / length(x2))\n  d  &lt;- mean(x1) - mean(x2)\n  z  &lt;- (d - selisih0) / se\n  ci &lt;- d + c(-1, 1) * qnorm(1 - (1 - conf) / 2) * se\n  c(selisih = d, SE = se, z = z, p_value = 2 * pnorm(-abs(z)),\n    CI_bawah = ci[1], CI_atas = ci[2])\n}\n\nset.seed(112)\nbandung  &lt;- round(rlnorm(420, log(185000), 0.5), -2)\nsurabaya &lt;- round(rlnorm(380, log(172000), 0.5), -2)\nc(Mean_Bandung = mean(bandung), Mean_Surabaya = mean(surabaya))\n\n Mean_Bandung Mean_Surabaya \n     215654.3      204398.4 \n\nround(uji_z2(bandung, surabaya), 4)\n\n   selisih         SE          z    p_value   CI_bawah    CI_atas \n11255.8647  8376.6077     1.3437     0.1790 -5161.9848 27673.7141 \n\n\nKesimpulan: selisih rata-rata nilai belanja sampel sekitar Rp 11.300 (Bandung lebih tinggi), p-value = 0.179. Pada taraf 5%, bukti belum cukup untuk menyatakan rata-rata nilai belanja kedua kota berbeda; selang kepercayaan selisihnya masih memuat nol. Selisih di sampel bisa saja muncul karena variasi sampling – data nilai belanja sangat beragam. Meskipun data individu menjulur kanan, CLT menjamin \\(\\bar{x}_1 - \\bar{x}_2\\) mendekati normal karena kedua sampel besar.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#asumsi-uji-t",
+    "href": "chapters/bab-3.html#asumsi-uji-t",
+    "title": "3  Uji Z & Uji T",
+    "section": "6.1 Asumsi Uji t",
+    "text": "6.1 Asumsi Uji t\n\n\n\n\n\n\n\n\nAsumsi\nArti\nCara memeriksa\n\n\n\n\nSampel acak / independen\nObservasi tidak saling memengaruhi\nDesain pengumpulan data (Pertemuan 3)\n\n\nNormalitas\nPopulasi (atau selisih, untuk uji berpasangan) kira-kira normal\nHistogram, boxplot, QQ-plot\n\n\nKesamaan varians (hanya uji pooled)\n\\(\\sigma_1^2 = \\sigma_2^2\\)\nRasio SD; lebih aman pakai Welch\n\n\n\nSeberapa penting normalitas? Uji t cukup tahan (robust) terhadap penyimpangan normalitas berkat CLT:\n\n\n\nUkuran sampel\nSyarat praktis\n\n\n\n\n\\(n &lt; 15\\)\nData harus kira-kira normal, tanpa outlier\n\n\n\\(15 \\le n &lt; 40\\)\nBoleh sedikit menceng, tanpa outlier ekstrem\n\n\n\\(n \\ge 40\\)\nUmumnya aman meskipun data menceng",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#qq-plot-memeriksa-normalitas-secara-visual",
+    "href": "chapters/bab-3.html#qq-plot-memeriksa-normalitas-secara-visual",
+    "title": "3  Uji Z & Uji T",
+    "section": "6.2 QQ-Plot: Memeriksa Normalitas Secara Visual",
+    "text": "6.2 QQ-Plot: Memeriksa Normalitas Secara Visual\nQQ-plot membandingkan kuantil data dengan kuantil distribusi normal. Jika data normal, titik-titik mengikuti garis lurus.\n\nset.seed(113)\ncontoh_normal  &lt;- rnorm(30, 50, 10)\ncontoh_menceng &lt;- rexp(30, 0.1)\ncontoh_outlier &lt;- c(rnorm(29, 50, 5), 95)\n\npar(mfrow = c(1, 3))\nfor (d in list(list(contoh_normal, \"Normal\"), list(contoh_menceng, \"Menjulur kanan\"),\n               list(contoh_outlier, \"Ada outlier\"))) {\n  qqnorm(d[[1]], main = d[[2]], pch = 16, col = \"#4C72B0\")\n  qqline(d[[1]], col = \"firebrick\", lwd = 2)\n}\n\n\n\n\n\n\n\npar(mfrow = c(1, 1))\n\nPola melengkung menandakan kemencengan; satu titik yang jauh dari garis menandakan outlier.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#langkah-12-hipotesis-dan-asumsi",
+    "href": "chapters/bab-3.html#langkah-12-hipotesis-dan-asumsi",
+    "title": "3  Uji Z & Uji T",
+    "section": "7.1 Langkah 1–2: Hipotesis dan Asumsi",
+    "text": "7.1 Langkah 1–2: Hipotesis dan Asumsi\n\\(H_0: \\mu \\le 24\\) jam (target terpenuhi); \\(H_1: \\mu &gt; 24\\) jam (target terlampaui); \\(\\alpha = 0{,}05\\).\n\npar(mfrow = c(1, 2))\nhist(tiket, breaks = 6, col = \"#9ecae1\", border = \"white\",\n     main = \"Waktu penyelesaian\", xlab = \"Jam\")\nqqnorm(tiket, pch = 16, col = \"#4C72B0\"); qqline(tiket, col = \"firebrick\", lwd = 2)\n\n\n\n\n\n\n\npar(mfrow = c(1, 1))\n\nDengan \\(n = 18\\), data tampak kira-kira simetris dan titik QQ-plot mengikuti garis tanpa outlier – asumsi normalitas cukup terpenuhi.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#langkah-3-perhitungan-manual",
+    "href": "chapters/bab-3.html#langkah-3-perhitungan-manual",
+    "title": "3  Uji Z & Uji T",
+    "section": "7.2 Langkah 3: Perhitungan Manual",
+    "text": "7.2 Langkah 3: Perhitungan Manual\n\nn_t   &lt;- length(tiket)\nt_hit &lt;- (mean(tiket) - 24) / (sd(tiket) / sqrt(n_t))\ndf_t  &lt;- n_t - 1\nc(t = round(t_hit, 4), df = df_t, t_kritis = round(qt(0.95, df_t), 4),\n  p_value = round(1 - pt(t_hit, df_t), 4))\n\n       t       df t_kritis  p_value \n  2.3618  17.0000   1.7396   0.0152",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#langkah-4-dengan-t.test",
+    "href": "chapters/bab-3.html#langkah-4-dengan-t.test",
+    "title": "3  Uji Z & Uji T",
+    "section": "7.3 Langkah 4: Dengan t.test()",
+    "text": "7.3 Langkah 4: Dengan t.test()\n\nt.test(tiket, mu = 24, alternative = \"greater\")\n\n\n    One Sample t-test\n\ndata:  tiket\nt = 2.3618, df = 17, p-value = 0.01519\nalternative hypothesis: true mean is greater than 24\n95 percent confidence interval:\n 24.4537     Inf\nsample estimates:\nmean of x \n 25.72222 \n\n\nPerhatikan bahwa uji satu arah menghasilkan selang kepercayaan satu sisi (batas bawah saja, batas atas Inf). Untuk melaporkan rentang rata-rata, gunakan selang dua sisi:\n\nround(t.test(tiket)$conf.int, 2)\n\n[1] 24.18 27.26\nattr(,\"conf.level\")\n[1] 0.95",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#langkah-5-kesimpulan",
+    "href": "chapters/bab-3.html#langkah-5-kesimpulan",
+    "title": "3  Uji Z & Uji T",
+    "section": "7.4 Langkah 5: Kesimpulan",
+    "text": "7.4 Langkah 5: Kesimpulan\n\\(t(17) = 2.36\\), \\(p = 0.0152\\). Pada taraf 5%, terdapat bukti yang cukup bahwa rata-rata waktu penyelesaian tiket melebihi target 24 jam. Taksiran rata-ratanya 25.7 jam (CI 95%: 24.2–27.3 jam), sehingga kelebihannya kemungkinan antara 0.2 dan 3.3 jam.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#dua-versi-pooled-dan-welch",
+    "href": "chapters/bab-3.html#dua-versi-pooled-dan-welch",
+    "title": "3  Uji Z & Uji T",
+    "section": "8.1 Dua Versi: Pooled dan Welch",
+    "text": "8.1 Dua Versi: Pooled dan Welch\n\n\n\n\n\n\n\n\n\nPooled (varians sama)\nWelch (varians tidak harus sama)\n\n\n\n\nAsumsi\n\\(\\sigma_1^2 = \\sigma_2^2\\)\nTidak mengasumsikan varians sama\n\n\nStandard error\n\\(s_p\\sqrt{\\dfrac{1}{n_1} + \\dfrac{1}{n_2}}\\) dengan \\(s_p^2 = \\dfrac{(n_1-1)s_1^2 + (n_2-1)s_2^2}{n_1+n_2-2}\\)\n\\(\\sqrt{\\dfrac{s_1^2}{n_1} + \\dfrac{s_2^2}{n_2}}\\)\n\n\nDerajat bebas\n\\(n_1 + n_2 - 2\\)\nRumus Welch–Satterthwaite (biasanya pecahan)\n\n\nR\nt.test(x, y, var.equal = TRUE)\nt.test(x, y) (bawaan R)\n\n\n\nStatistik uji keduanya: \\(t = \\dfrac{(\\bar{x}_1 - \\bar{x}_2) - 0}{SE}\\).\n\n\n\n\n\n\nPenting\n\n\n\nRekomendasi modern: gunakan Welch sebagai bawaan. Jika varians memang sama, hasil Welch hampir identik dengan pooled; jika varians berbeda (terutama dengan ukuran kelompok tidak seimbang), uji pooled bisa sangat menyesatkan. Aturan praktis lama “pooled boleh jika SD terbesar/terkecil &lt; 2” masih sering diajarkan, tetapi Welch aman di kedua situasi.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#contoh-uji-ab-waktu-checkout",
+    "href": "chapters/bab-3.html#contoh-uji-ab-waktu-checkout",
+    "title": "3  Uji Z & Uji T",
+    "section": "8.2 Contoh: Uji A/B Waktu Checkout",
+    "text": "8.2 Contoh: Uji A/B Waktu Checkout\nTim produk menguji desain halaman checkout baru. Pengguna diacak ke desain lama (A) atau baru (B), lalu dicatat waktu menyelesaikan pembayaran (detik).\n\nset.seed(114)\ndesain_A &lt;- round(rnorm(28, mean = 74, sd = 14), 1)\ndesain_B &lt;- round(rnorm(32, mean = 65, sd = 11), 1)\n\nringkas &lt;- function(x) c(n = length(x), Mean = mean(x), SD = sd(x), Median = median(x))\nkable(round(rbind(A_lama = ringkas(desain_A), B_baru = ringkas(desain_B)), 2),\n      caption = \"Waktu checkout (detik)\")\n\n\nWaktu checkout (detik)\n\n\n\nn\nMean\nSD\nMedian\n\n\n\n\nA_lama\n28\n73.50\n15.41\n75.50\n\n\nB_baru\n32\n65.83\n10.19\n64.15\n\n\n\n\n\n\nboxplot(list(\"A (lama)\" = desain_A, \"B (baru)\" = desain_B), col = c(\"#fdae6b\", \"#9ecae1\"),\n        horizontal = TRUE, las = 1, xlab = \"Waktu checkout (detik)\",\n        main = \"Uji A/B Desain Checkout\")\nstripchart(list(desain_A, desain_B), add = TRUE, method = \"jitter\", pch = 16,\n           col = rgb(0, 0, 0, 0.4), jitter = 0.15)\n\n\n\n\n\n\n\n\nHipotesis: \\(H_0: \\mu_A = \\mu_B\\) (tidak ada perbedaan); \\(H_1: \\mu_A \\ne \\mu_B\\); \\(\\alpha = 0{,}05\\). (Uji dua arah dipilih karena desain baru bisa saja justru lebih lambat.)\n\n8.2.1 Perhitungan Manual (Welch)\n\nn1 &lt;- length(desain_A); n2 &lt;- length(desain_B)\nv1 &lt;- var(desain_A);    v2 &lt;- var(desain_B)\nse_w &lt;- sqrt(v1 / n1 + v2 / n2)\nt_w  &lt;- (mean(desain_A) - mean(desain_B)) / se_w\ndf_w &lt;- (v1 / n1 + v2 / n2)^2 / ((v1 / n1)^2 / (n1 - 1) + (v2 / n2)^2 / (n2 - 1))\nc(selisih = round(mean(desain_A) - mean(desain_B), 3), SE = round(se_w, 3),\n  t = round(t_w, 4), df = round(df_w, 2), p_value = signif(2 * pt(-abs(t_w), df_w), 4))\n\n selisih       SE        t       df  p_value \n 7.67100  3.42500  2.24010 45.78000  0.02999 \n\n\n\n\n8.2.2 Dengan t.test()\n\nt.test(desain_A, desain_B)                          # Welch (bawaan)\n\n\n    Welch Two Sample t-test\n\ndata:  desain_A and desain_B\nt = 2.2401, df = 45.778, p-value = 0.02999\nalternative hypothesis: true difference in means is not equal to 0\n95 percent confidence interval:\n  0.7770369 14.5658202\nsample estimates:\nmean of x mean of y \n 73.49643  65.82500 \n\nt.test(desain_A, desain_B, var.equal = TRUE)$p.value  # pooled, sebagai pembanding\n\n[1] 0.02504345\n\n\n\n\n8.2.3 Besar Efek: Cohen’s d\nP-value tidak menunjukkan seberapa besar perbedaannya. Cohen’s d menyatakan selisih mean dalam satuan simpangan baku gabungan:\n\\[d = \\frac{\\bar{x}_1 - \\bar{x}_2}{s_p}\\]\n\n\n\n\\(\\lvert d \\rvert\\)\nPedoman kasar (Cohen)\n\n\n\n\nsekitar 0,2\nKecil\n\n\nsekitar 0,5\nSedang\n\n\nsekitar 0,8 atau lebih\nBesar\n\n\n\n\ncohen_d &lt;- function(x, y) {\n  sp &lt;- sqrt(((length(x) - 1) * var(x) + (length(y) - 1) * var(y)) / (length(x) + length(y) - 2))\n  (mean(x) - mean(y)) / sp\n}\nround(cohen_d(desain_A, desain_B), 3)\n\n[1] 0.595\n\n\nKesimpulan: Terdapat perbedaan yang signifikan antara kedua desain, Welch \\(t(45.8) = 2.24\\), \\(p = 0.03\\). Desain baru rata-rata 7.7 detik lebih cepat (CI 95%: 0.8–14.6 detik), dengan besar efek \\(d = 0.6\\) (sedang).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#mengapa-welch-lebih-aman-simulasi",
+    "href": "chapters/bab-3.html#mengapa-welch-lebih-aman-simulasi",
+    "title": "3  Uji Z & Uji T",
+    "section": "8.3 Mengapa Welch Lebih Aman? Simulasi",
+    "text": "8.3 Mengapa Welch Lebih Aman? Simulasi\nKita simulasikan situasi \\(H_0\\) benar (mean sama) tetapi varians berbeda jauh, dengan kelompok kecil bervarians besar.\n\nset.seed(115)\nsim_tipe1 &lt;- replicate(5000, {\n  x &lt;- rnorm(10, 50, 15)   # kelompok kecil, SD besar\n  y &lt;- rnorm(40, 50, 5)    # kelompok besar, SD kecil\n  c(Pooled = t.test(x, y, var.equal = TRUE)$p.value &lt;= 0.05,\n    Welch  = t.test(x, y)$p.value &lt;= 0.05)\n})\nround(rowMeans(sim_tipe1), 3)   # seharusnya sekitar 0.05\n\nPooled  Welch \n 0.255  0.052 \n\n\nUji pooled menolak \\(H_0\\) yang benar jauh lebih sering dari 5%, sedangkan Welch tetap mendekati 5%.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#contoh-skor-sebelum-dan-sesudah-pelatihan",
+    "href": "chapters/bab-3.html#contoh-skor-sebelum-dan-sesudah-pelatihan",
+    "title": "3  Uji Z & Uji T",
+    "section": "9.1 Contoh: Skor Sebelum dan Sesudah Pelatihan",
+    "text": "9.1 Contoh: Skor Sebelum dan Sesudah Pelatihan\nDua belas karyawan mengikuti tes analisis data sebelum dan sesudah pelatihan tiga hari.\n\npelatihan &lt;- data.frame(\n  karyawan = paste0(\"K\", sprintf(\"%02d\", 1:12)),\n  sebelum  = c(52, 68, 45, 71, 60, 55, 80, 48, 63, 58, 74, 66),\n  sesudah  = c(58, 72, 50, 74, 67, 57, 84, 55, 66, 65, 77, 70)\n)\npelatihan$selisih &lt;- pelatihan$sesudah - pelatihan$sebelum\npelatihan\n\n   karyawan sebelum sesudah selisih\n1       K01      52      58       6\n2       K02      68      72       4\n3       K03      45      50       5\n4       K04      71      74       3\n5       K05      60      67       7\n6       K06      55      57       2\n7       K07      80      84       4\n8       K08      48      55       7\n9       K09      63      66       3\n10      K10      58      65       7\n11      K11      74      77       3\n12      K12      66      70       4\n\nround(c(Mean_selisih = mean(pelatihan$selisih), SD_selisih = sd(pelatihan$selisih)), 3)\n\nMean_selisih   SD_selisih \n       4.583        1.782 \n\n\n\npar(mfrow = c(1, 2))\nmatplot(t(pelatihan[, c(\"sebelum\", \"sesudah\")]), type = \"b\", pch = 16, lty = 1,\n        col = rgb(0.2, 0.4, 0.7, 0.6), xaxt = \"n\", xlim = c(0.8, 2.2),\n        ylab = \"Skor tes\", main = \"Setiap garis = satu karyawan\")\naxis(1, at = 1:2, labels = c(\"Sebelum\", \"Sesudah\"))\nhist(pelatihan$selisih, breaks = seq(-1, 8, by = 1), col = \"#a1d99b\", border = \"white\",\n     xlim = c(-1, 8), main = \"Distribusi selisih\", xlab = \"Sesudah - Sebelum\")\nabline(v = 0, col = \"firebrick\", lwd = 2, lty = 2)\n\n\n\n\n\n\n\npar(mfrow = c(1, 1))\n\nHampir semua garis naik; seluruh selisih positif.\nHipotesis: \\(H_0: \\mu_d \\le 0\\) (pelatihan tidak menaikkan skor); \\(H_1: \\mu_d &gt; 0\\); \\(\\alpha = 0{,}05\\).\n\nd &lt;- pelatihan$selisih\nt_d &lt;- mean(d) / (sd(d) / sqrt(length(d)))\ndata.frame(t = round(t_d, 4), df = length(d) - 1,\n           p_value = signif(1 - pt(t_d, length(d) - 1), 4))\n\n       t df   p_value\n1 8.9115 11 1.154e-06\n\n\n\nt.test(pelatihan$sesudah, pelatihan$sebelum, paired = TRUE, alternative = \"greater\")\n\n\n    Paired t-test\n\ndata:  pelatihan$sesudah and pelatihan$sebelum\nt = 8.9115, df = 11, p-value = 1.154e-06\nalternative hypothesis: true mean difference is greater than 0\n95 percent confidence interval:\n 3.659682      Inf\nsample estimates:\nmean difference \n       4.583333",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#mengapa-pasangan-penting",
+    "href": "chapters/bab-3.html#mengapa-pasangan-penting",
+    "title": "3  Uji Z & Uji T",
+    "section": "9.2 Mengapa Pasangan Penting?",
+    "text": "9.2 Mengapa Pasangan Penting?\nApa yang terjadi jika data yang sama keliru dianalisis sebagai dua kelompok independen?\n\nkable(data.frame(\n  Analisis = c(\"Berpasangan (benar)\", \"Independen (keliru)\"),\n  t = round(c(t.test(pelatihan$sesudah, pelatihan$sebelum, paired = TRUE)$statistic,\n              t.test(pelatihan$sesudah, pelatihan$sebelum)$statistic), 3),\n  p_value = signif(c(t.test(pelatihan$sesudah, pelatihan$sebelum, paired = TRUE)$p.value,\n                     t.test(pelatihan$sesudah, pelatihan$sebelum)$p.value), 3)\n), caption = \"Data sama, desain analisis berbeda (dua arah)\")\n\n\nData sama, desain analisis berbeda (dua arah)\n\n\nAnalisis\nt\np_value\n\n\n\n\nBerpasangan (benar)\n8.912\n2.30e-06\n\n\nIndependen (keliru)\n1.089\n2.88e-01\n\n\n\n\n\n\nround(c(SD_skor_sebelum = sd(pelatihan$sebelum), SD_selisih = sd(pelatihan$selisih)), 2)\n\nSD_skor_sebelum      SD_selisih \n          10.68            1.78 \n\n\nKaryawan sangat berbeda kemampuan awalnya (SD skor sekitar 11 poin), tetapi kenaikan tiap orang relatif konsisten (SD selisih hanya sekitar 1.8). Analisis berpasangan menghilangkan variasi antarindividu dan hanya melihat perubahan dalam diri setiap orang, sehingga jauh lebih peka. Analisis independen mencampuradukkan perbedaan antarkaryawan dengan efek pelatihan, sehingga efek yang jelas pun tampak tidak signifikan.\n\n\n\n\n\n\nPeringatanCatatan desain\n\n\n\nTanpa kelompok kontrol, kenaikan skor tidak dapat sepenuhnya dikaitkan dengan pelatihan – bisa karena efek latihan mengerjakan tes yang sama dua kali. Desain terbaik membandingkan selisih kelompok yang dilatih dengan kelompok kontrol yang diacak.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#anatomi-output-t.test",
+    "href": "chapters/bab-3.html#anatomi-output-t.test",
+    "title": "3  Uji Z & Uji T",
+    "section": "10.1 Anatomi Output t.test()",
+    "text": "10.1 Anatomi Output t.test()\n\n\n\n\n\n\n\nBagian output\nArti\n\n\n\n\nt = ...\nStatistik uji: jarak selisih dari \\(H_0\\) dalam satuan SE\n\n\ndf = ...\nDerajat bebas (pecahan pada Welch)\n\n\np-value = ...\nPeluang hasil seekstrem ini jika \\(H_0\\) benar\n\n\nalternative hypothesis: ...\nArah \\(H_1\\) yang dipakai – periksa apakah sesuai rencana\n\n\n95 percent confidence interval\nRentang nilai masuk akal untuk \\(\\mu\\), \\(\\mu_1 - \\mu_2\\), atau \\(\\mu_d\\)\n\n\nsample estimates\nMean sampel (atau mean selisih)\n\n\n\nHasil t.test() dapat diambil bagian per bagian:\n\nhasil &lt;- t.test(desain_A, desain_B)\nc(t = unname(hasil$statistic), df = unname(hasil$parameter), p = hasil$p.value)\n\n          t          df           p \n 2.24005339 45.77805471  0.02998521 \n\nhasil$conf.int\n\n[1]  0.7770369 14.5658202\nattr(,\"conf.level\")\n[1] 0.95\n\nhasil$estimate\n\nmean of x mean of y \n 73.49643  65.82500",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#format-pelaporan",
+    "href": "chapters/bab-3.html#format-pelaporan",
+    "title": "3  Uji Z & Uji T",
+    "section": "10.2 Format Pelaporan",
+    "text": "10.2 Format Pelaporan\nSebuah laporan hasil uji yang lengkap memuat: uji yang dipakai, statistik uji dengan df, p-value, besar efek dengan selang kepercayaan, dan kesimpulan dalam konteks. Contoh:\n\n“Uji t Welch menunjukkan waktu checkout desain baru (M = 65.8 detik, SD = 10.2) lebih cepat daripada desain lama (M = 73.5, SD = 15.4), t(45.8) = 2.24, p = 0.03, selisih 7.7 detik (CI 95%: 0.8–14.6), d = 0.6.”",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#pertanyaan-1-apakah-rata-rata-post-test-seluruh-peserta-mencapai-standar-kompetensi-70",
+    "href": "chapters/bab-3.html#pertanyaan-1-apakah-rata-rata-post-test-seluruh-peserta-mencapai-standar-kompetensi-70",
+    "title": "3  Uji Z & Uji T",
+    "section": "11.1 Pertanyaan 1: Apakah Rata-rata Post-test Seluruh Peserta Mencapai Standar Kompetensi 70?",
+    "text": "11.1 Pertanyaan 1: Apakah Rata-rata Post-test Seluruh Peserta Mencapai Standar Kompetensi 70?\nUji t satu sampel; \\(H_0: \\mu \\le 70\\) vs \\(H_1: \\mu &gt; 70\\).\n\nq1 &lt;- t.test(kasus$post, mu = 70, alternative = \"greater\")\nq1\n\n\n    One Sample t-test\n\ndata:  kasus$post\nt = -1.3012, df = 43, p-value = 0.8999\nalternative hypothesis: true mean is greater than 70\n95 percent confidence interval:\n 65.41608      Inf\nsample estimates:\nmean of x \n       68 \n\nround(t.test(kasus$post)$conf.int, 2)\n\n[1] 64.9 71.1\nattr(,\"conf.level\")\n[1] 0.95",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#pertanyaan-2-apakah-pelatihan-meningkatkan-skor",
+    "href": "chapters/bab-3.html#pertanyaan-2-apakah-pelatihan-meningkatkan-skor",
+    "title": "3  Uji Z & Uji T",
+    "section": "11.2 Pertanyaan 2: Apakah Pelatihan Meningkatkan Skor?",
+    "text": "11.2 Pertanyaan 2: Apakah Pelatihan Meningkatkan Skor?\nUji t berpasangan pada seluruh peserta; \\(H_0: \\mu_d \\le 0\\) vs \\(H_1: \\mu_d &gt; 0\\).\n\nq2 &lt;- t.test(kasus$post, kasus$pre, paired = TRUE, alternative = \"greater\")\nq2\n\n\n    Paired t-test\n\ndata:  kasus$post and kasus$pre\nt = 13.093, df = 43, p-value &lt; 2.2e-16\nalternative hypothesis: true mean difference is greater than 0\n95 percent confidence interval:\n 9.666886      Inf\nsample estimates:\nmean difference \n       11.09091 \n\nround(t.test(kasus$gain)$conf.int, 2)   # CI dua sisi untuk rata-rata kenaikan\n\n[1]  9.38 12.80\nattr(,\"conf.level\")\n[1] 0.95",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#pertanyaan-3-apakah-kenaikan-skor-berbeda-antara-format-luring-dan-daring",
+    "href": "chapters/bab-3.html#pertanyaan-3-apakah-kenaikan-skor-berbeda-antara-format-luring-dan-daring",
+    "title": "3  Uji Z & Uji T",
+    "section": "11.3 Pertanyaan 3: Apakah Kenaikan Skor Berbeda antara Format Luring dan Daring?",
+    "text": "11.3 Pertanyaan 3: Apakah Kenaikan Skor Berbeda antara Format Luring dan Daring?\nUji t independen pada gain (kenaikan skor) kedua kelompok; \\(H_0: \\mu_{\\text{luring}} = \\mu_{\\text{daring}}\\) vs \\(H_1: \\mu_{\\text{luring}} \\ne \\mu_{\\text{daring}}\\).\n\ngain_lur &lt;- kasus$gain[kasus$format == \"Luring\"]\ngain_dar &lt;- kasus$gain[kasus$format == \"Daring\"]\nboxplot(list(Luring = gain_lur, Daring = gain_dar), col = c(\"#a1d99b\", \"#9ecae1\"),\n        ylab = \"Kenaikan skor (post - pre)\", main = \"Kenaikan Skor menurut Format Pelatihan\")\n\n\n\n\n\n\n\n\n\nq3 &lt;- t.test(gain_lur, gain_dar)\nq3\n\n\n    Welch Two Sample t-test\n\ndata:  gain_lur and gain_dar\nt = 2.248, df = 37.199, p-value = 0.03059\nalternative hypothesis: true difference in means is not equal to 0\n95 percent confidence interval:\n 0.3459328 6.6540672\nsample estimates:\nmean of x mean of y \n     13.0       9.5 \n\nround(cohen_d(gain_lur, gain_dar), 3)\n\n[1] 0.648",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#pertanyaan-diskusi-dan-jawaban",
+    "href": "chapters/bab-3.html#pertanyaan-diskusi-dan-jawaban",
+    "title": "3  Uji Z & Uji T",
+    "section": "11.4 Pertanyaan Diskusi dan Jawaban",
+    "text": "11.4 Pertanyaan Diskusi dan Jawaban\n1. Mengapa ketiga pertanyaan memakai uji yang berbeda?\nPertanyaan 1 membandingkan satu kelompok dengan sebuah angka (standar 70) → satu sampel. Pertanyaan 2 membandingkan dua pengukuran pada orang yang sama → berpasangan. Pertanyaan 3 membandingkan dua kelompok orang yang berbeda → independen.\n2. Apa jawaban untuk manajemen?\n\n(Q1) Rata-rata post-test 68; \\(p = 0.9\\). Bukti belum cukup bahwa rata-rata post-test melampaui standar 70.\n(Q2) Rata-rata kenaikan 11.1 poin; \\(p = 6.68 \\times 10^{-17}\\). Pelatihan diikuti kenaikan skor yang signifikan.\n(Q3) Selisih rata-rata kenaikan luring vs daring 3.5 poin, \\(p = 0.0306\\), \\(d = 0.65\\). Format luring menghasilkan kenaikan yang lebih besar secara signifikan.\n\n3. Mengapa Q3 memakai gain, bukan post-test saja?\nKarena skor awal peserta bervariasi. Membandingkan post-test saja mencampurkan perbedaan kemampuan awal dengan efek format pelatihan. Memakai gain mengendalikan skor awal setiap orang.\n4. Apa keterbatasan kesimpulan Q3?\nJika peserta memilih sendiri format pelatihannya, kelompok luring dan daring mungkin berbeda dalam hal lain (motivasi, jabatan, jarak rumah) – confounding (Pertemuan 3). Kesimpulan sebab-akibat tentang format membutuhkan pengacakan peserta ke format pelatihan.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#latihan-utama-a-dataset-sleep-uji-t-berpasangan",
+    "href": "chapters/bab-3.html#latihan-utama-a-dataset-sleep-uji-t-berpasangan",
+    "title": "3  Uji Z & Uji T",
+    "section": "12.1 Latihan Utama A: Dataset sleep (Uji t Berpasangan)",
+    "text": "12.1 Latihan Utama A: Dataset sleep (Uji t Berpasangan)\nDataset bawaan sleep mencatat tambahan jam tidur (extra) 10 pasien setelah diberi dua obat berbeda (group 1 dan 2). Setiap pasien menerima kedua obat (ID sama).\n\nsleep_wide &lt;- reshape(sleep, idvar = \"ID\", timevar = \"group\", direction = \"wide\")\nnames(sleep_wide) &lt;- c(\"ID\", \"obat1\", \"obat2\")\nsleep_wide$selisih &lt;- sleep_wide$obat2 - sleep_wide$obat1\nsleep_wide\n\n   ID obat1 obat2 selisih\n1   1   0.7   1.9     1.2\n2   2  -1.6   0.8     2.4\n3   3  -0.2   1.1     1.3\n4   4  -1.2   0.1     1.3\n5   5  -0.1  -0.1     0.0\n6   6   3.4   4.4     1.0\n7   7   3.7   5.5     1.8\n8   8   0.8   1.6     0.8\n9   9   0.0   4.6     4.6\n10 10   2.0   3.4     1.4\n\n\n\n12.1.1 Tugas 1: Tentukan desain dan uji yang tepat\nJawaban: desain berpasangan (setiap pasien menerima kedua obat), sehingga yang tepat adalah uji t berpasangan pada selisih obat 2 – obat 1.\n\n\n12.1.2 Tugas 2: Lakukan uji berpasangan dua arah dan uji independen (keliru), lalu bandingkan\n\nt.test(sleep_wide$obat2, sleep_wide$obat1, paired = TRUE)\n\n\n    Paired t-test\n\ndata:  sleep_wide$obat2 and sleep_wide$obat1\nt = 4.0621, df = 9, p-value = 0.002833\nalternative hypothesis: true mean difference is not equal to 0\n95 percent confidence interval:\n 0.7001142 2.4598858\nsample estimates:\nmean difference \n           1.58 \n\nt.test(sleep_wide$obat2, sleep_wide$obat1)$p.value\n\n[1] 0.07939414\n\n\nJawaban: uji berpasangan menghasilkan p-value sekitar 0.0028 (signifikan pada 5%), sedangkan uji independen yang keliru menghasilkan sekitar 0.079 (tidak signifikan). Mengabaikan pasangan membuang informasi bahwa setiap pasien menjadi kontrol bagi dirinya sendiri.\n\n\n12.1.3 Tugas 3: Periksa asumsi normalitas selisih\n\nqqnorm(sleep_wide$selisih, pch = 16, col = \"#4C72B0\",\n       main = \"QQ-plot selisih (obat2 - obat1)\")\nqqline(sleep_wide$selisih, col = \"firebrick\", lwd = 2)\n\n\n\n\n\n\n\n\nJawaban: dengan hanya 10 pasangan, normalitas penting. Titik-titik kira-kira mengikuti garis tanpa outlier yang jelas, sehingga uji t berpasangan masih dapat diterima (dengan catatan ukuran sampel sangat kecil).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#latihan-utama-b-dataset-toothgrowth-uji-t-independen",
+    "href": "chapters/bab-3.html#latihan-utama-b-dataset-toothgrowth-uji-t-independen",
+    "title": "3  Uji Z & Uji T",
+    "section": "12.2 Latihan Utama B: Dataset ToothGrowth (Uji t Independen)",
+    "text": "12.2 Latihan Utama B: Dataset ToothGrowth (Uji t Independen)\nToothGrowth mencatat panjang odontoblas (len) 60 marmut yang diberi vitamin C melalui jus jeruk (OJ) atau asam askorbat (VC). Setiap marmut hanya menerima satu jenis suplemen.\n\n12.2.1 Tugas 4: Bandingkan panjang odontoblas antara OJ dan VC pada dosis 0,5 mg/hari\n\ntg &lt;- subset(ToothGrowth, dose == 0.5)\ntapply(tg$len, tg$supp, function(v) round(c(n = length(v), Mean = mean(v), SD = sd(v)), 2))\n\n$OJ\n    n  Mean    SD \n10.00 13.23  4.46 \n\n$VC\n    n  Mean    SD \n10.00  7.98  2.75 \n\n\n\nhasil_tg &lt;- t.test(len ~ supp, data = tg)\nhasil_tg\n\n\n    Welch Two Sample t-test\n\ndata:  len by supp\nt = 3.1697, df = 14.969, p-value = 0.006359\nalternative hypothesis: true difference in means between group OJ and group VC is not equal to 0\n95 percent confidence interval:\n 1.719057 8.780943\nsample estimates:\nmean in group OJ mean in group VC \n           13.23             7.98 \n\nround(cohen_d(tg$len[tg$supp == \"OJ\"], tg$len[tg$supp == \"VC\"]), 2)\n\n[1] 1.42\n\n\n\n\n12.2.2 Tugas 5: Tuliskan kesimpulan lengkap\nJawaban: pada dosis 0,5 mg/hari, rata-rata panjang odontoblas kelompok OJ (13.23) lebih tinggi daripada VC (7.98), Welch \\(t(15) = 3.17\\), \\(p = 0.0064\\), selisih CI 95%: 1.72–8.78. Besar efeknya sangat besar (\\(d = 1.42\\)), meskipun tiap kelompok hanya berisi 10 marmut.\n\n\n12.2.3 Tugas 6 (Tantangan): Satu sampel\nApakah rata-rata panjang odontoblas kelompok VC dosis 2 mg/hari berbeda dari 25?\n\nvc2 &lt;- ToothGrowth$len[ToothGrowth$supp == \"VC\" & ToothGrowth$dose == 2]\nt.test(vc2, mu = 25)\n\n\n    One Sample t-test\n\ndata:  vc2\nt = 0.7514, df = 9, p-value = 0.4716\nalternative hypothesis: true mean is not equal to 25\n95 percent confidence interval:\n 22.70791 29.57209\nsample estimates:\nmean of x \n    26.14 \n\n\nJawaban: p-value = 0.472; tidak ada bukti bahwa rata-ratanya berbeda dari 25 – nilai 25 berada di dalam selang kepercayaan 95%.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/bab-3.html#latihan-tambahan-self-check",
+    "href": "chapters/bab-3.html#latihan-tambahan-self-check",
+    "title": "3  Uji Z & Uji T",
+    "section": "12.3 Latihan Tambahan (Self-Check)",
+    "text": "12.3 Latihan Tambahan (Self-Check)\nKerjakan soal-soal berikut secara mandiri sebelum melihat kunci jawaban pada komentar kode.\nSoal A. Tentukan uji yang tepat: (1) membandingkan rata-rata gaji lulusan dua universitas; (2) membandingkan tekanan darah pasien sebelum dan sesudah terapi; (3) memeriksa apakah rata-rata isi botol berbeda dari 600 ml (\\(\\sigma\\) mesin diketahui 4 ml); (4) membandingkan kadar TSS di titik hulu dan hilir yang diukur pada 20 hari yang sama.\n\n# Kunci jawaban:\n# (1) Uji t dua sampel independen (Welch)\n# (2) Uji t berpasangan\n# (3) Uji z satu sampel\n# (4) Uji t berpasangan -- pasangan hulu-hilir pada HARI YANG SAMA\n#     (kondisi cuaca harian memengaruhi keduanya)\n\nSoal B. Sampel 16 pengukuran memiliki \\(\\bar{x} = 103{,}2\\) dan \\(s = 6{,}4\\). Uji \\(H_0: \\mu = 100\\) vs \\(H_1: \\mu \\ne 100\\) pada \\(\\alpha = 0{,}05\\) secara manual.\n\n# Kunci jawaban:\nt &lt;- (103.2 - 100) / (6.4 / sqrt(16))   # = 2.0\nqt(0.975, 15)                           # t kritis = 2.131\n2 * pt(-abs(t), 15)                     # p = 0.064 -&gt; gagal menolak H0 pada 5%\n# Catatan: dengan z (keliru), p = 0.0455 -&gt; \"signifikan\". Pentingnya memakai t untuk n kecil!\n\nSoal C. Kelompok 1: \\(n = 12\\), \\(\\bar{x} = 45\\), \\(s = 5\\). Kelompok 2: \\(n = 15\\), \\(\\bar{x} = 40\\), \\(s = 6\\). Hitung statistik uji t pooled, df, dan Cohen’s d.\n\n# Kunci jawaban:\nsp &lt;- sqrt((11 * 5^2 + 14 * 6^2) / 25)        # 5.58\nt  &lt;- (45 - 40) / (sp * sqrt(1/12 + 1/15))    # 2.31 ; df = 25\n2 * pt(-t, 25)                                # p = 0.029\n(45 - 40) / sp                                # d = 0.90 (besar)\n\nSoal D. Seorang peneliti mengukur waktu reaksi 15 peserta dengan dan tanpa kafein (setiap peserta diuji dua kali), lalu melaporkan hasil t.test(kafein, tanpa) dengan \\(p = 0{,}18\\) dan menyimpulkan “kafein tidak berpengaruh”. Apa kesalahannya?\n\n# Kunci jawaban:\n# (1) Datanya berpasangan (peserta yang sama), tetapi dianalisis sebagai independen -&gt; harus\n#     t.test(kafein, tanpa, paired = TRUE); variasi antarpeserta yang besar menutupi efek.\n# (2) \"Gagal menolak H0\" bukan bukti \"tidak berpengaruh\"; laporkan CI selisih dan besar efek.\n# (3) Periksa juga urutan perlakuan (sebaiknya diacak/diseimbangkan untuk\n#     menghindari efek belajar).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Uji Z & Uji T</span>"
     ]
   },
   {
